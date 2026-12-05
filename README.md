@@ -31,4 +31,4 @@ CatBoost, XGBoost, FiBiNet을 Optuna로 튜닝하고 앙상블했습니다. 담�
 - **MLOps·데이터**: Airflow, MLflow, Feast, FastAPI, Docker, Kafka
 
 ## 연락
-- GitHub: [@ssangmin-junior](https://github.com/ssangmin-junior)
+-email : parksm990319@gmail.com
